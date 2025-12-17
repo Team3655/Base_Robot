@@ -72,30 +72,30 @@ public class ModuleIOTalonFX implements ModuleIO {
     switch (index) {
       // Front left
       case 0:
-        driveTalon = new TalonFX(1, Constants.CANIVORE);
-        turnTalon = new TalonFX(2, Constants.CANIVORE);
-        cancoder = new CANcoder(3, Constants.CANIVORE);
+        driveTalon = new TalonFX(DriveConstants.FL_DRIVE_ID, Constants.CANIVORE);
+        turnTalon = new TalonFX(DriveConstants.FL_TURN_ID, Constants.CANIVORE);
+        cancoder = new CANcoder(DriveConstants.FL_ENCODER_ID, Constants.CANIVORE);
         absoluteEncoderOffset = DriveConstants.FRONT_LEFT_ENCODER_OFFSET;
         break;
       // Front right
       case 1:
-        driveTalon = new TalonFX(4, Constants.CANIVORE);
-        turnTalon = new TalonFX(5, Constants.CANIVORE);
-        cancoder = new CANcoder(6, Constants.CANIVORE);
+        driveTalon = new TalonFX(DriveConstants.FR_DRIVE_ID, Constants.CANIVORE);
+        turnTalon = new TalonFX(DriveConstants.FR_TURN_ID, Constants.CANIVORE);
+        cancoder = new CANcoder(DriveConstants.FR_ENCODER_ID, Constants.CANIVORE);
         absoluteEncoderOffset = DriveConstants.FRONT_RIGHT_ENCODER_OFFSET;
         break;
       // Back left
       case 2:
-        driveTalon = new TalonFX(7, Constants.CANIVORE);
-        turnTalon = new TalonFX(8, Constants.CANIVORE);
-        cancoder = new CANcoder(9, Constants.CANIVORE);
+        driveTalon = new TalonFX(DriveConstants.BL_DRIVE_ID, Constants.CANIVORE);
+        turnTalon = new TalonFX(DriveConstants.BL_TURN_ID, Constants.CANIVORE);
+        cancoder = new CANcoder(DriveConstants.BL_ENCODER_ID, Constants.CANIVORE);
         absoluteEncoderOffset = DriveConstants.BACK_LEFT_ENCODER_OFFSET;
         break;
       // Back right
       case 3:
-        driveTalon = new TalonFX(10, Constants.CANIVORE);
-        turnTalon = new TalonFX(11, Constants.CANIVORE);
-        cancoder = new CANcoder(12, Constants.CANIVORE);
+        driveTalon = new TalonFX(DriveConstants.BR_DRIVE_ID, Constants.CANIVORE);
+        turnTalon = new TalonFX(DriveConstants.BR_TURN_ID, Constants.CANIVORE);
+        cancoder = new CANcoder(DriveConstants.BR_ENCODER_ID, Constants.CANIVORE);
         absoluteEncoderOffset = DriveConstants.BACK_RIGHT_ENCODER_OFFSET;
         break;
       default:

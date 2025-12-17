@@ -26,7 +26,7 @@ public class GyroIOPigeon2 implements GyroIO {
    * <a href=
    * "https://assets.pokemon.com/assets/cms2/img/pokedex/full//016.png">pidgey</a>
    */
-  private final Pigeon2 pidgey = new Pigeon2(20, Constants.CANIVORE);
+  private final Pigeon2 pidgey = new Pigeon2(DriveConstants.PIGEON_ID, Constants.CANIVORE);
 
   private final StatusSignal<Angle> yaw = pidgey.getYaw();
   private final Queue<Double> yawPositionQueue;
