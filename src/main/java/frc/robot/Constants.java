@@ -55,9 +55,8 @@ import edu.wpi.first.wpilibj.RobotBase;
  */
 public final class Constants {
 
-  public static final String CANIVORE_NAME = "ctre";
+  public static final String CANIVORE_NAME = "canivore";
   public static final CANBus CANIVORE = new CANBus(CANIVORE_NAME);
-
 
   // Size of the robot
   public static final double BUMPER_WIDTH_X = Units.inchesToMeters(33.5);
